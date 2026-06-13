@@ -1,0 +1,6 @@
+{
+  "name": "Angalaeswari Transport",
+  "description": "Corporate website for Angalaeswari Transport, providing heavy vehicle transportation, fleet movement, and nationwide logistics services in India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
